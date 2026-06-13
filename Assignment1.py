@@ -8,7 +8,6 @@ np.random.seed(42)
 # PERCEPTRON
 class Perceptron:
     """
-    Rosenblatt's Perceptron - Single-layer neural network with hard limiter.
 
     Key formulas:
         v = w^T x + b
@@ -152,10 +151,9 @@ class Adaline:
 # DATA GENERATION FOR AND & OR GATES
 
 def generate_logic_data(gate_type: str) -> Tuple[np.ndarray, np.ndarray]:
-    # 
+
     #     X: Input patterns (4 x 2) for all 4 binary combinations
     #     y: Target outputs (+1 for True, -1 for False)
-    # 
 
     X = np.array([
         [-1, -1],  # (0, 0)
